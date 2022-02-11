@@ -1,4 +1,4 @@
-# User Stories pour la page "Connexion"
+# User Stories pour la page "Chat"
 
 ## L'utilisateur veut continuer une conversation avec un de ses contacts
 **Étant donné** que je suis un utilisateur qui possède des contacts dans ma liste à gauche de l'écran,
